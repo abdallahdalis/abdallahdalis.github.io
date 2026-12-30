@@ -1,323 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Abdallah Dalis · Empirical Economist</title>
-<meta name="description" content="Empirical economist. Housing, property taxes, prices and applied causal inference. Who actually pays when the economy takes a hit? M.S. Economics, DePaul (2026). Chicago." />
-<meta property="og:title" content="Abdallah Dalis · Empirical Economist" />
-<meta property="og:description" content="Who actually pays? Research on housing, property taxes, prices, and the uneven incidence of economic shocks." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://abdallahdalis.github.io/" />
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/fonts.css" />
-<link rel="stylesheet" href="site.css" />
-<script>
-/* Apply saved theme before paint to avoid flash */
-(function(){
-  const t = localStorage.getItem('theme') ||
-    (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  document.documentElement.dataset.theme = t;
-})();
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdallah Dalis · Economist</title>
+<meta name="description" content="Economist who works with all kinds of data, micro and macro. Forecasting, econometrics and data analysis. NABE Chicago Ambassador.">
+<meta property="og:title" content="Abdallah Dalis · Economist">
+<meta property="og:description" content="Economist who works with all kinds of data, micro and macro. Monthly CPI calls, housing and property tax research, and an interactive map of food access in Chicago.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abdallahdalis.github.io/">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-
-<nav class="nav" aria-label="Site">
-  <div class="nav-inner">
-    <a class="brand" href="#top">Abdallah Dalis</a>
-    <div class="links">
-      <a href="#award" class="hide-sm">Award</a>
-      <a href="#flagship">Map</a>
-      <a href="#papers" class="hide-sm">Papers</a>
-      <a href="https://github.com/abdallahdalis" target="_blank" rel="noopener">GitHub</a>
-      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">◐</button>
-    </div>
-  </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="wrap hero-inner">
-    <h1>Abdallah Dalis</h1>
-    <p class="role">Empirical economist · applied causal inference</p>
-    <p class="degree">M.S. Economics &amp; Quantitative Analysis, DePaul University, Kellstadt Graduate School of Business (2026, With Distinction) · B.S. Mathematics &amp; Computer Science, UIC</p>
-    <p class="thesis">My research asks one question: <span class="q">when the economy takes a hit, who actually pays?</span> I trace how aggregate shocks and market structures land unevenly across counties, neighborhoods, and households.</p>
-    <p class="award-badge">🏆 2nd place, Graduate Cohort · COVID Information Commons 2025 international student paper challenge (NSF-funded) · presented at the Federal Reserve Bank of Chicago</p>
-    <p class="status"><span class="dot"></span>Now: open to economics roles across research, business, consulting, finance and government</p>
-    <div class="contact">
-      <a href="mailto:dalisabdallah@gmail.com">dalisabdallah@gmail.com</a>
-      <span><a href="https://linkedin.com/in/abdallahdalis">LinkedIn</a></span>
-      <span><a href="https://github.com/abdallahdalis">GitHub</a></span>
-      <span><a href="https://drive.google.com/file/d/1ZACO66TGZDvLpOrHQhGQk7j8ogvn9Dai/view" target="_blank" rel="noopener">Résumé</a></span>
-    </div>
-  </div>
+<main>
+<header id="top">
+  <h1>Abdallah Dalis</h1>
+  <p>Economist · NABE Chicago Ambassador</p>
+  <p><i>Greater Chicago Area</i></p>
+  <p><a href="mailto:dalisabdallah@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/abdallahdalis/">LinkedIn</a> · <a href="https://github.com/abdallahdalis">GitHub</a> · <a href="https://drive.google.com/file/d/1ZACO66TGZDvLpOrHQhGQk7j8ogvn9Dai/view">Resume</a></p>
 </header>
 
-<main>
+<div class="abs">
+  <h2>Abstract</h2>
+  <p>Economist who works with all kinds of data, micro and macro. At Duly Health, merged 1.2 million claim rows and priced a year of care against every payer's fees. For the CTA, built the model behind a team project mapping food access across 791 Chicago census tracts. Housing research traced who paid Chicago's property tax after COVID, and placed second in a Columbia paper challenge.</p>
+  <p>Open to economics and data roles in research, business, consulting, finance and government.</p>
+</div>
 
-  <!-- ============ AWARD ============ -->
-  <section id="award">
-    <div class="wrap reveal">
-      <p class="eyebrow">🏆 Award-winning research</p>
-      <h2>Housing &amp; Tax Inequality in Chicago's COVID-19 Recovery</h2>
-      <p class="prepared">
-        2nd place, Graduate Cohort · COVID Information Commons 2025, an international student paper challenge (NSF-funded)<br>
-        Sole-authored · presented at the Federal Reserve Bank of Chicago
-      </p>
-      <p class="lede">
-        Chicago homeowners' property taxes rose $469 million in tax year 2024. Growth in total taxes
-        explains just over half of that rise. The rest came from a shift of the tax base from business
-        property toward homes. The analysis is descriptive, not causal.
-        <a href="assets/CIC_Housing_Tax_Inequality_Dalis.pdf" target="_blank" rel="noopener">Read the paper (PDF, December 2026) →</a>
-        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7692301" target="_blank" rel="noopener">SSRN page →</a>
-      </p>
-
-      <div class="award-grid">
-        <div>
-          <a class="poster-link" href="assets/housing_poster_2026.pdf" target="_blank" rel="noopener">
-            <img class="poster" src="assets/housing_poster_2026.png" alt="Research poster, December 2026: Chicago homeowners' property taxes rose $469 million in 2024, about $255 million from growth in total taxes and about $214 million from a shift toward homes" loading="lazy">
-          </a>
-          <p class="note">Poster updated December 2026. The <a href="assets/cic_poster.png" target="_blank" rel="noopener">original October 2025 poster</a> is still available; the new paper corrects its reading of the tax data.</p>
-        </div>
-        <div class="quotes">
-          <p class="qlabel">From the anonymous judging panel, on the 2025 version</p>
-          <blockquote>"The author clearly explained how COVID-19 affected housing and taxes for vulnerable groups, creating disparities, and offered strong recommendations connected to policy and community needs. The use of data made the findings credible."</blockquote>
-          <blockquote>"A strong and well-supported analysis of how housing affordability and property tax dependence deepened inequality during Chicago's COVID-19 recovery."</blockquote>
-          <blockquote>"A very interesting and relevant topic. The insights and findings are well supported by charts, which strengthen the paper."</blockquote>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FLAGSHIP MAP ============ -->
-  <section id="flagship">
-    <div class="wrap reveal">
-      <p class="eyebrow">Flagship project · Interactive</p>
-      <h2>Creating a Healthier, More Connected Future for the Far South Side</h2>
-      <p class="subtitle">CTA Red Line Extension and the Community of Roseland</p>
-      <p class="prepared">
-        An economic analysis prepared by the MSEQA Program, DePaul University · ECO 575 Data Practicum<br>
-        Prepared for the Chicago Transit Authority &amp; Roseland community leadership
-      </p>
-      <p class="lede">
-        <strong>The short version:</strong> many Chicago neighborhoods, especially on the South and West
-        sides, don't have a nearby affordable grocery store. This map predicts which of the city's 791
-        census tracts are most at risk. <strong>Click any tract</strong> to see why, or use the toggle
-        to compare the prediction with the official designation.
-      </p>
-
-      <div class="mapcard">
-        <div class="maptools">
-          <div class="seg" id="modeSeg">
-            <button data-mode="pred" class="on">Predicted probability</button>
-            <button data-mode="actual">Actual food desert</button>
-          </div>
-          <button class="btn" id="roseBtn">Zoom to Roseland</button>
-          <button class="btn" id="resetBtn">Reset view</button>
-          <div class="spacer"></div>
-          <div class="legend">
-            <span id="legLo">low</span>
-            <span class="bar" id="legBar"></span>
-            <span id="legHi">high</span>
-          </div>
-        </div>
-        <div id="map"></div>
-      </div>
-
-      <div class="stats">
-        <div class="stat"><div class="big" data-count="71" data-suffix="%">0%</div><div class="lab">of Roseland's tracts are food deserts, vs. 26% citywide</div></div>
-        <div class="stat"><div class="big" data-count="0.38" data-prefix="+" data-suffix=" pp" data-dec="2">+0.00 pp</div><div class="lab">more food-desert risk for each 1-point rise in a tract's Black share, income held constant</div></div>
-        <div class="stat"><div class="big" data-count="791">0</div><div class="lab">Chicago census tracts analyzed, using public USDA data</div></div>
-      </div>
-
-      <p class="note">
-        Outcome: USDA LILA-at-½-mile flag. Covariates: % Black, % Hispanic, log median family income,
-        % SNAP, % no-vehicle households. Predicted probabilities use the published full specification
-        (cluster-robust by community area). Built in Python &amp; Stata; mapped with Leaflet.
-        <strong>Team practicum (ECO 575, DePaul); my contribution: the logit specification,
-        marginal-effects analysis, and this visualization.</strong>
-        <a href="assets/Roseland_FoodAccess_Brief_Group2.pdf" target="_blank" rel="noopener">Read the executive summary (PDF) →</a>
-      </p>
-    </div>
-  </section>
-
-  <!-- ============ OTHER PAPERS ============ -->
-  <section id="papers">
-    <div class="wrap reveal">
-      <p class="eyebrow">Selected work</p>
-      <h2>Other research &amp; analysis</h2>
-      <div style="margin-top:18px">
-        <div class="proj">
-          <h3>Medicaid Expansion &amp; Healthcare Labor Markets</h3>
-          <p><strong>When states expanded Medicaid under the ACA, did healthcare workers' pay and jobs change?</strong>
-             A staggered difference-in-differences comparing expansion against non-expansion states,
-             using American Community Survey microdata. Joint with Josh Cray.</p>
-          <p class="meta">Stata · health &amp; labor economics · <a href="assets/Medicaid_Healthcare_Labor_Dalis.pdf" target="_blank" rel="noopener">paper (PDF)</a></p>
-        </div>
-        <div class="proj">
-          <h3><a href="https://github.com/abdallahdalis/empirical-io" target="_blank" rel="noopener">Empirical Industrial Organization</a></h3>
-          <p><strong>How do firms set prices, and what happens when two of them merge?</strong>
-             Two structural projects: demand estimation and merger simulation (Berry logit demand, 2SLS,
-             Bertrand markups, re-solving the pricing equilibrium under the merged firm), and production
-             functions and markups (Olley&ndash;Pakes across six estimators on a 2,971 firm-year panel,
-             correcting for which firms survive).</p>
-          <p class="meta">R · structural IO ·
-             <a href="assets/IO_Demand_Mergers_Dalis.pdf" target="_blank" rel="noopener">demand &amp; mergers (PDF)</a> ·
-             <a href="assets/IO_ProductionFunctions_Markups_Dalis.pdf" target="_blank" rel="noopener">production &amp; markups (PDF)</a> ·
-             <a href="https://github.com/abdallahdalis/empirical-io" target="_blank" rel="noopener">code</a></p>
-        </div>
-        <div class="proj">
-          <h3>Market Concentration &amp; Consumer Welfare in Health Insurance</h3>
-          <p><strong>Does a near-monopoly insurer mean worse outcomes for consumers?</strong>
-             Using 2024 Illinois Department of Insurance data: the Illinois group health-insurance market
-             concentrates at an HHI near 6,521, with one insurer (HCSC / BCBS Illinois) holding about 80%.
-             The dominance largely doesn't produce consumer harm; claims handling, not market power,
-             drives most consumer friction.</p>
-          <p class="meta">Applied micro · IO &amp; health insurance ·
-             <a href="assets/HCSC_Market_Concentration_Dalis.pdf" target="_blank" rel="noopener">paper (PDF)</a> ·
-             <a href="https://github.com/abdallahdalis/health-insurance-concentration" target="_blank" rel="noopener">code</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    Abdallah Dalis · Chicago, IL · Map data: USDA Food Access Research Atlas (2019), City of Chicago tract boundaries.
+<section id="cpi">
+  <h2>Monthly CPI call</h2>
+  <p>A public call goes out before each monthly inflation report and is scored after it. The record is one for two. The next call, for December, is out before the January 13 report.</p>
+  <div class="tab">
+    <p>Table 1: Calls and first prints, monthly change in consumer prices</p>
+    <div class="scroll"><table>
+      <thead>
+        <tr class="grp"><th></th><th colspan="2">Call</th><th colspan="2">Report</th><th></th></tr>
+        <tr><th>Month</th><th class="num">All</th><th class="num">Core</th><th class="num">All</th><th class="num">Core</th><th>Score</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Oct 2026</td><td class="num">0.3%</td><td class="num">0.2%</td><td class="num">0.4%</td><td class="num">0.3%</td><td>Low on both</td></tr>
+        <tr><td>Nov 2026</td><td class="num">−0.1%</td><td class="num">0.2%</td><td class="num">−0.1%</td><td class="num">0.2%</td><td>Matched both</td></tr>
+      </tbody>
+    </table></div>
   </div>
-</footer>
+  <p>The model behind the call is <i>Inflation by Parts</i>. Its average miss on 13 years of first prints is within 0.02 points of the Cleveland Fed's. The project also tests whether Fed hikes push rents up across 7 shock series. The answer depends on the shock, so it is reported as unsettled.</p>
+</section>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<section id="award">
+  <h2>Housing and property taxes after COVID</h2>
+  <p>Chicago homeowners' property taxes rose $469 million in tax year 2024. Just over half came from growth in total taxes. The rest came from the tax base shifting toward homes. Board of Review appeals added 4.3 points to homes' share of that base, bringing it back to its 2019 level.</p>
+  <figure>
+    <svg class="chart" viewBox="0 0 560 270" role="img" aria-label="Average home price change by price tier: under $250K 74%, $250K to $450K 49%, $450K to $700K 39%, $700K or more 30%">
+      <rect class="first" x="44" y="30" width="76" height="200"/><rect x="176" y="98.9" width="76" height="131.1"/><rect x="308" y="125.6" width="76" height="104.4"/><rect x="440" y="150.2" width="76" height="79.8"/>
+      <line x1="20" x2="540" y1="230" y2="230"/>
+      <g text-anchor="middle"><text x="82" y="22">74%</text><text x="214" y="91">49%</text><text x="346" y="118">39%</text><text x="478" y="142">30%</text>
+      <text x="82" y="256">Under $250K</text><text x="214" y="256">$250–450K</text><text x="346" y="256">$450–700K</text><text x="478" y="256">$700K+</text></g>
+    </svg>
+    <figcaption>Figure 1: Home prices rose fastest where homes were cheapest. Average change in Cook County by price tier, early 2020 to late 2024.</figcaption>
+  </figure>
+  <p>That gap was already opening before the pandemic. The analysis is descriptive, not causal. An earlier version took 2nd place in the Graduate Cohort of the COVID Information Commons Student Paper Challenge (NSF-funded) and was presented at a Chicago Fed conference in October 2025. Read the <a href="assets/CIC_Housing_Tax_Inequality_Dalis.pdf">paper</a>, its <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7692301">SSRN page</a> or the <a href="assets/housing_poster_2026.pdf">poster</a>.</p>
+</section>
+
+<section id="flagship">
+  <h2>Food access in Roseland</h2>
+  <p>Many Chicago neighborhoods, most of them on the South and West sides, have no affordable grocery store nearby. In Roseland, 71% of census tracts are food deserts, against 26% citywide. Holding income constant, each 1-point rise in a tract's Black share adds 0.38 points of food-desert risk.</p>
+  <figure>
+    <div class="tools"><button id="pred" aria-pressed="true">Predicted risk</button><button id="actual" aria-pressed="false">Actual</button> <button id="zoom" aria-pressed="false">Roseland only</button></div>
+    <svg class="map" id="map" viewBox="0 0 560 718" role="img" aria-label="Map of Chicago census tracts shaded by food-desert risk. Risk is highest on the South and West sides."></svg>
+    <div class="key"><span id="lo">0%</span><i></i><span id="hi">80%</span></div>
+    <p class="info" id="info" aria-live="polite">Tap any tract to see its numbers.</p>
+    <figcaption>Figure 2: Predicted chance that a tract is a food desert, from a logit model of 791 tracts. Data: USDA Food Access Research Atlas (2019) and City of Chicago tract boundaries.</figcaption>
+  </figure>
+  <p>This was a team practicum at DePaul for the Chicago Transit Authority and Roseland community leaders. My part was the logit model, the marginal effects and this map. Read the <a href="assets/Roseland_FoodAccess_Brief_Group2.pdf">executive summary</a>.</p>
+</section>
+
+<section id="more">
+  <h2>More research</h2>
+  <p class="run"><b>Monetary policy and county jobs.</b> The standard design gets the sign wrong. Using the actual rate, hikes seem to raise jobs in rate-sensitive counties. Using true Fed surprises, the effect can't be told apart from zero.</p>
+  <p class="run"><b>Medicaid expansion and healthcare pay.</b> Physicians gained the most in pay after Medicaid expansion (+3.4%). Joint with Josh Cray, using staggered difference-in-differences.</p>
+  <p class="run"><b>Mergers and markups.</b> How firms set prices, and what happens when two of them merge. Demand estimation with a merger simulation, and production functions on 2,971 firm-years.</p>
+  <p class="run"><b>Health insurance in Illinois.</b> One insurer holds about 80% of the group market in 2024 data. Claims handling, more than market power, drives most consumer friction.</p>
+</section>
+
+<section id="papers">
+  <h2>Papers and code</h2>
+  <ol>
+    <li>Housing and Tax Inequality in Chicago's COVID-19 Recovery. <a href="assets/CIC_Housing_Tax_Inequality_Dalis.pdf">Paper</a>, <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7692301">SSRN</a>.</li>
+    <li>Who Carried the Hikes? Household Debt Stress, 2022 to 2025. Working paper. <a href="https://github.com/abdallahdalis/who-carried-the-hikes">Code</a>.</li>
+    <li>Medicaid Expansion and Healthcare Labor Markets, with Josh Cray. <a href="assets/Medicaid_Healthcare_Labor_Dalis.pdf">Paper</a>.</li>
+    <li>Empirical Industrial Organization. <a href="assets/IO_Demand_Mergers_Dalis.pdf">Demand and mergers</a>, <a href="assets/IO_ProductionFunctions_Markups_Dalis.pdf">production and markups</a>, <a href="https://github.com/abdallahdalis/empirical-io">code</a>.</li>
+    <li>Market Concentration and Consumer Welfare in the Illinois Group Health Insurance Market. <a href="assets/HCSC_Market_Concentration_Dalis.pdf">Paper</a>.</li>
+  </ol>
+</section>
+
+<section id="experience">
+  <h2>Experience and education</h2>
+  <table class="wide"><tbody>
+    <tr><td>NABE Chicago</td><td><i>Ambassador</i></td><td>May 2026 to now</td></tr>
+    <tr><td>DePaul University</td><td><i>Graduate Research Assistant</i></td><td>Sep 2025 to Jun 2026</td></tr>
+    <tr><td>Chicago Transit Authority</td><td><i>Economic &amp; Data Analyst Intern</i></td><td>May 2024 to Apr 2025</td></tr>
+    <tr><td>Duly Health and Care</td><td><i>Health Economics &amp; Analytics Intern</i></td><td>May to Aug 2023</td></tr>
+    <tr><td>Apple</td><td><i>Technical Specialist</i></td><td>Sep 2022 to Apr 2024</td></tr>
+  </tbody></table>
+  <p class="run"><b>Education.</b> MS Economics &amp; Quantitative Analysis, DePaul University, Kellstadt Graduate School of Business (2026, with distinction). BS Mathematics &amp; Computer Science, UIC (2025).</p>
+  <p class="run"><b>Awards.</b> 2nd place, Graduate Cohort, COVID Information Commons Student Paper Challenge (2025). Top 8 abstract, NABE Edmund A. Mennis Contributed Papers Award (2026). Two NABE Foundation scholarships (2026).</p>
+  <p class="run"><b>Tools.</b> R, Stata, Python, SQL, LaTeX, Bloomberg Terminal, Power BI, Tableau.</p>
+</section>
+<footer>Abdallah Dalis, Chicago</footer>
+</main>
 <script>
-/* ---------- theme toggle ---------- */
-const themeBtn = document.getElementById('themeBtn');
-let tileLayer; // set below; re-created on theme change
-function currentTheme(){ return document.documentElement.dataset.theme; }
-function applyTiles(){
-  if (tileLayer) tileLayer.remove();
-  const dark = currentTheme() === 'dark';
-  tileLayer = L.tileLayer(
-    dark ? 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
-         : 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
-    {attribution:'&copy; OpenStreetMap &copy; CARTO', subdomains:'abcd', maxZoom:19}
-  ).addTo(map);
-  if (layer) layer.bringToFront();
+{
+const $=i=>document.getElementById(i),map=$('map'),NS='http://www.w3.org/2000/svg';let D,mode='pred';
+const paint=()=>[...map.children].forEach((e,i)=>{const t=D.t[i],v=mode==='pred'?(t[3]??0)/.8:t[4];e.style.setProperty('--p',Math.round(v*100)+'%')});
+const pc=v=>v==null?'no data':Math.round(v)+'%';
+const show=i=>{const [,area,tract,p,a,b,h,inc,snap,car]=D.t[i];map.querySelector('.sel')?.classList.remove('sel');map.children[i].classList.add('sel');
+  $('info').textContent=`${area||'Chicago'}, tract ${tract}. Predicted ${p==null?'no data':pc(p*100)}, ${a?'is':'is not'} a food desert. Family income ${inc==null?'no data':'$'+inc.toLocaleString('en-US')}. Black ${pc(b)}, Hispanic ${pc(h)}, SNAP ${pc(snap)}, no car ${pc(car)}.`};
+fetch('tracts.json').then(r=>r.json()).then(d=>{D=d;d.t.forEach((t,i)=>{const e=document.createElementNS(NS,'path');e.setAttribute('d',t[0]);e.onclick=()=>show(i);map.append(e)});paint()}).catch(()=>{$('info').textContent='The map could not load. The executive summary has the results.'});
+const pick=m=>{mode=m;$('pred').setAttribute('aria-pressed',m==='pred');$('actual').setAttribute('aria-pressed',m==='actual');$('lo').textContent=m==='pred'?'0%':'Not a food desert';$('hi').textContent=m==='pred'?'80%':'Food desert';if(D)paint()};
+$('pred').onclick=()=>pick('pred');$('actual').onclick=()=>pick('actual');
+$('zoom').onclick=()=>{if(!D)return;const on=$('zoom').getAttribute('aria-pressed')!=='true',[a,b,c,e]=D.roseland;$('zoom').setAttribute('aria-pressed',on);map.setAttribute('viewBox',on?`${a-40} ${b-12} ${c-a+80} ${e-b+24}`:`0 0 ${D.w} ${D.h}`)};
 }
-themeBtn.onclick = () => {
-  const next = currentTheme() === 'dark' ? 'light' : 'dark';
-  document.documentElement.dataset.theme = next;
-  localStorage.setItem('theme', next);
-  applyTiles();
-};
-
-/* ---------- reveal on scroll (with failsafe) ---------- */
-const io = new IntersectionObserver((es)=>{
-  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-},{threshold:.08});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-/* Failsafe: if the observer never fires (unusual embeds, old browsers),
-   reveal everything rather than leave the page blank. */
-setTimeout(()=>{
-  if(document.querySelectorAll('.reveal.in').length===0){
-    document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
-    document.querySelectorAll('.stat .big').forEach(el=>{
-      el.textContent = (el.dataset.prefix||'') + el.dataset.count + (el.dataset.suffix||'');
-    });
-  }
-},700);
-
-/* ---------- animated counters ---------- */
-function animateCounter(el){
-  const target = parseFloat(el.dataset.count);
-  const dec = parseInt(el.dataset.dec||'0',10);
-  const pre = el.dataset.prefix||'', suf = el.dataset.suffix||'';
-  const dur = 1100, t0 = performance.now();
-  function tick(t){
-    const k = Math.min(1,(t-t0)/dur), eased = 1-Math.pow(1-k,3);
-    el.textContent = pre + (target*eased).toFixed(dec).toLocaleString() + suf;
-    if(k<1) requestAnimationFrame(tick);
-    else el.textContent = pre + Number(target.toFixed(dec)).toLocaleString(undefined,{minimumFractionDigits:dec}) + suf;
-  }
-  requestAnimationFrame(tick);
-}
-const statIO = new IntersectionObserver((es)=>{
-  es.forEach(e=>{ if(e.isIntersecting){ animateCounter(e.target); statIO.unobserve(e.target); } });
-},{threshold:.6});
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  document.querySelectorAll('.stat .big').forEach(el=>statIO.observe(el));
-}else{
-  document.querySelectorAll('.stat .big').forEach(el=>{
-    el.textContent = (el.dataset.prefix||'') + el.dataset.count + (el.dataset.suffix||'');
-  });
-}
-
-/* ---------- map ---------- */
-const map = L.map('map', {scrollWheelZoom:false}).setView([41.83,-87.70], 11);
-let layer;
-applyTiles();
-map.on('click',()=>map.scrollWheelZoom.enable());
-
-let mode = 'pred';
-function ramp(t){
-  t = Math.max(0,Math.min(1,t));
-  const stops=[[239,246,255],[191,219,254],[147,197,253],[251,191,36],[239,68,68],[153,27,27]];
-  const x=t*(stops.length-1), i=Math.floor(x), f=x-i;
-  const a=stops[i], b=stops[Math.min(i+1,stops.length-1)];
-  const c=a.map((v,k)=>Math.round(v+(b[k]-v)*f));
-  return `rgb(${c[0]},${c[1]},${c[2]})`;
-}
-function colorFor(p){
-  if(mode==='actual') return p.actual===1 ? '#dc2626' : (p.actual===0 ? '#dcfce7' : '#e5e7eb');
-  return p.pred==null ? '#e5e7eb' : ramp(p.pred);
-}
-function style(f){return{fillColor:colorFor(f.properties),weight:0.4,color:'#94a3b8',fillOpacity:0.82};}
-
-function popupHtml(p){
-  const pct=v=>v==null?'—':v.toFixed(1)+'%';
-  const inc=p.medinc==null?'—':'$'+Number(p.medinc).toLocaleString();
-  const predTxt=p.pred==null?'—':(p.pred*100).toFixed(0)+'%';
-  const isFD=p.actual===1;
-  return `<div class="lp">
-    <b>${p.area||'Chicago'} · Tract ${p.tract||''}</b>
-    <span class="flag ${isFD?'yes':'no'}">${isFD?'Food desert (USDA)':'Not a food desert'}</span>
-    <div class="row"><span class="k">Predicted probability</span><span>${predTxt}</span></div>
-    <div class="row"><span class="k">% Black</span><span>${pct(p.pct_black)}</span></div>
-    <div class="row"><span class="k">% Hispanic</span><span>${pct(p.pct_hispanic)}</span></div>
-    <div class="row"><span class="k">Median family income</span><span>${inc}</span></div>
-    <div class="row"><span class="k">% on SNAP</span><span>${pct(p.pct_snap)}</span></div>
-    <div class="row"><span class="k">% no vehicle</span><span>${pct(p.pct_hunv)}</span></div>
-  </div>`;
-}
-
-fetch('tracts.geojson').then(r=>r.json()).then(gj=>{
-  layer = L.geoJSON(gj,{
-    style,
-    onEachFeature:(f,l)=>{
-      l.bindPopup(popupHtml(f.properties),{maxWidth:280});
-      l.on('mouseover',()=>l.setStyle({weight:1.6,color:'#0f172a'}));
-      l.on('mouseout',()=>layer.resetStyle(l));
-    }
-  }).addTo(map);
-  map.fitBounds(layer.getBounds(),{padding:[10,10]});
-});
-
-document.querySelectorAll('#modeSeg button').forEach(b=>{
-  b.onclick=()=>{
-    document.querySelectorAll('#modeSeg button').forEach(x=>x.classList.remove('on'));
-    b.classList.add('on'); mode=b.dataset.mode;
-    if(layer) layer.setStyle(style);
-    document.getElementById('legLo').textContent = mode==='actual'?'Not food desert':'low';
-    document.getElementById('legHi').textContent = mode==='actual'?'Food desert':'high';
-  };
-});
-
-const bar=document.getElementById('legBar');
-for(let i=0;i<24;i++){const s=document.createElement('i');s.style.background=ramp(i/23);bar.appendChild(s);}
-
-document.getElementById('roseBtn').onclick=()=>map.setView([41.700,-87.617],13);
-document.getElementById('resetBtn').onclick=()=>{ if(layer) map.fitBounds(layer.getBounds(),{padding:[10,10]}); };
 </script>
 </body>
 </html>
