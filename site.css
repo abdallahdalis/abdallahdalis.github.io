@@ -27,7 +27,7 @@ table{border-collapse:collapse;margin:0 auto;border-top:1.6px solid var(--ink);b
 th{font-weight:400;border-bottom:1px solid var(--ink)}th,td{padding:4px 14px;text-align:left}th:first-child,td:first-child{padding-left:4px}th:last-child,td:last-child{padding-right:4px}
 .num{text-align:right}thead .grp th{border:0;text-align:center;padding-bottom:0}.wide{width:100%}
 .scroll{overflow-x:auto}.wide td:last-child{white-space:nowrap}.wide td{padding-inline:8px}
-.map{max-width:460px}.map path{stroke:var(--edge);stroke-width:.4;cursor:pointer;fill:color-mix(in srgb,var(--acc) var(--p),var(--lo))}.map path.sel{stroke:var(--ink);stroke-width:2}
+.map{max-width:460px}.map path{stroke:var(--edge);stroke-width:.5;vector-effect:non-scaling-stroke;cursor:pointer;fill:color-mix(in srgb,var(--acc) var(--p),var(--lo))}.map path.sel{stroke:var(--ink);stroke-width:2}
 .tools{text-align:center;font-size:17px;margin-bottom:12px}
 button{font:inherit;color:var(--acc);background:none;border:0;padding:9px 8px;cursor:pointer}button[aria-pressed=true]{color:var(--ink);border-bottom:1.6px solid var(--ink)}
 .key{display:flex;gap:10px;justify-content:center;align-items:center;font-size:17px;margin-top:10px}.key i{width:140px;height:11px;background:linear-gradient(90deg,var(--lo),var(--acc))}
