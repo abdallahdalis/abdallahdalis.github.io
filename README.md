@@ -20,7 +20,7 @@ toggle to the actual USDA designation.
 - **Covariates:** % Black, % Hispanic, log median family income, % SNAP, % no-vehicle households
 - **Headline:** holding income constant, a 1-point rise in % Black population raises
   food-desert probability by ≈0.38 pp (p < 1e-7); Roseland's tracts are food deserts at
-  71% vs 26% citywide.
+  71% vs 25% citywide.
 - **Stack:** Python / Stata (model), Leaflet (map)
 
 > Team practicum (ECO 575, DePaul). My contribution: the logit specification,
